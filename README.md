@@ -12,9 +12,6 @@
 [![AI Doubts](https://img.shields.io/badge/AI%20Doubts-Gemini%20%26%20Google-7C3AED?style=for-the-badge)](#key-features)
 [![Theme](https://img.shields.io/badge/UI-Light%20%26%20AMOLED%20Dark-111827?style=for-the-badge)](#key-features)
 [![License](https://img.shields.io/badge/License-Freeware-5C6BC0?style=for-the-badge)](./LICENSE)
-<a href="https://rookieenough.github.io/Orion-Data/app/?id=neet-mcq" target="_blank">
-  <img src="https://img.shields.io/badge/ORION_STORE-%E2%9C%A6_DOWNLOAD_NOW_%E2%9C%A6-7C3AED?style=for-the-badge&logo=rocket&logoColor=FFD700&labelColor=0B1020" alt="Get NEET MCQ on Orion Store" />
-</a>
 
 [Download APK](https://github.com/AnabrataBiswas/NEET-MCQ/releases/latest) • [Screenshots](#interface-showcase) • [Question Bank](#question-bank-breakdown) • [Features](#key-features) • [Report an Issue](https://github.com/AnabrataBiswas/NEET-MCQ/issues/new/choose)
 
